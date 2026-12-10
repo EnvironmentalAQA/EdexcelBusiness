@@ -107,6 +107,22 @@ CASES = [
         ("Extract C – The future", "SeaBreeze is considering two options: buying a chain of glamping sites or refurbishing its existing parks to attract higher-spending "
          "customers.")],
         [T(["", "2023", "2024"], [["Average occupancy (%)", "71", "66"], ["Revenue (£m)", "64", "62"], ["Staff turnover (%)", "58", "61"]], caption="Figure 1 – SeaBreeze Parks")]),
+    Case("B3-COFFEE", 3, "Practice context: UK coffee shops", [
+        ("Extract A – The market", "The UK has about 27 000 coffee shops. Branded chains hold about half of outlets; independents and non-specialists (supermarket cafés, "
+         "petrol stations) the rest. Self-serve coffee machines in convenience stores sell a cup for about £1.50, against £3.50 in a chain."),
+        ("Extract B – Costs", "Coffee bean prices rose by over 50% in 2024. Rents, energy and the National Living Wage also rose. Several chains closed stores in high "
+         "streets with falling footfall and opened drive-throughs on retail parks."),
+        ("Extract C – BeanHouse", "BeanHouse, an independent with three shops, roasts its own beans. Its owner is deciding whether to franchise the brand or open a "
+         "fourth shop financed by a bank loan.")],
+        [T(["", "2023", "2024"], [["BeanHouse revenue (£000)", "780", "820"], ["Operating profit (£000)", "74", "49"], ["Cups sold (000)", "236", "232"]], caption="Figure 1 – BeanHouse")]),
+    Case("B3-GAMES", 3, "Practice context: the video games industry", [
+        ("Extract A – A global market", "Global video games revenue is about &#36;180 billion a year, more than film and music combined. Mobile games make up about half; "
+         "most are free to download and earn money from in-game purchases."),
+        ("Extract B – Development", "A major game can cost over &#36;200 million and take five years to develop. Some studios have cut staff after expensive games "
+         "sold below forecasts; others use smaller teams and early access releases to test demand."),
+        ("Extract C – PixelForge", "PixelForge, a UK studio with 60 staff, has a hit mobile game. A US publisher has offered to buy 51% of the studio. The founders could "
+         "accept or remain independent and fund their next game with the help of the UK's Video Games Tax Relief.")],
+        [T(["", "2023", "2024"], [["PixelForge revenue (£m)", "9.2", "14.6"], ["Staff", "42", "60"], ["Share of revenue from in-game purchases (%)", "71", "78"]], caption="Figure 1 – PixelForge")]),
 ]
 
 QUESTIONS = [
@@ -280,4 +296,30 @@ QUESTIONS = [
     DR("B3-TOURISM-d", "business-growth", "B3-TOURISM", "Evaluate whether SeaBreeze Parks should buy a chain of glamping sites or refurbish its existing parks.", 20,
        ["AO1: inorganic vs organic growth; niche markets; risk", "AO2: glamping growth; falling occupancy",
         "AO3: glamping enters a growing niche quickly; refurbishment raises prices and quality at existing sites", "AO4: integration and culture problems; cost; staff issues; recommendation"], d=5),
+    DR("B3-COFFEE-a", "competitiveness", "B3-COFFEE", "Assess the threat that self-serve coffee machines pose to coffee shop chains.", 8,
+       ["AO1: substitutes; competition; price sensitivity", "AO2: £1.50 against £3.50", "AO3: convenient, cheap substitute takes price-sensitive customers",
+        "AO4: coffee shops sell experience and space; different occasions"], d=2),
+    DR("B3-COFFEE-b", "managing-finance", "B3-COFFEE", "Using Figure 1, assess BeanHouse's financial performance in 2024.", 10,
+       ["AO1: profit margins; revenue; volume", "AO2: revenue +5.1%; operating profit £74 000 → £49 000; margin 9.5% → 6.0%; cups down 1.7%",
+        "AO3: price rises lifted revenue while costs rose faster", "AO4: one year only; bean prices may fall; other independents' results unknown"], d=3),
+    DR("B3-COFFEE-c", "external-influences", "B3-COFFEE", "Assess the impact of rising costs on coffee shops.", 12,
+       ["AO1: costs; inflation; margins; PED", "AO2: beans +50%; rents, energy, NLW; closures", "AO3: margins squeezed; price rises risk lost sales; move to drive-throughs",
+        "AO4: inelastic demand of loyal customers; larger chains buy in bulk; size of impact varies"], d=3),
+    DR("B3-COFFEE-d", "business-growth", "B3-COFFEE", "Evaluate whether BeanHouse should franchise its brand or open a fourth shop financed by a bank loan.", 20,
+       ["AO1: franchising; organic growth; loan finance; risk and control", "AO2: three shops; own roasting; falling profit",
+        "AO3: franchising grows fast with franchisees' capital and sells beans; a fourth shop keeps control and quality",
+        "AO4: brand risk from franchisees; loan interest with weaker profit; recommendation"], d=5),
+    DR("B3-GAMES-a", "marketing-mix", "B3-GAMES", "Assess the use of free-to-download pricing for mobile games.", 8,
+       ["AO1: pricing strategies; freemium", "AO2: in-game purchases 78% of PixelForge revenue", "AO3: large user base; revenue from keen players",
+        "AO4: most players never pay; ethical concerns about in-game spending"], d=3),
+    DR("B3-GAMES-b", "decision-techniques", "B3-GAMES", "Assess the risks to games studios of very high development costs.", 10,
+       ["AO1: investment appraisal; risk; uncertainty", "AO2: &#36;200 million; five years; staff cuts", "AO3: long payback; one flop can cause losses",
+        "AO4: early access tests demand; hits earn large returns; portfolio of games"], d=3),
+    DR("B3-GAMES-c", "staffing-organisation", "B3-GAMES", "Using Figure 1, assess the challenges PixelForge faces from its rapid growth.", 12,
+       ["AO1: growth; organisational structure; recruitment; overtrading", "AO2: revenue +59%; staff 42 → 60", "AO3: recruitment and training; communication; culture; cash",
+        "AO4: growth funded by a hit; dependence on one game; management skills"], d=3),
+    DR("B3-GAMES-d", "entrepreneurs", "B3-GAMES", "Evaluate whether PixelForge's founders should sell 51% of the studio to the US publisher or remain independent.", 20,
+       ["AO1: control; sources of finance; ownership", "AO2: 51% stake; tax relief; hit game",
+        "AO3: publisher brings finance, marketing and global reach; independence keeps control and future profits",
+        "AO4: loss of control and culture; risk of the next game failing; recommendation"], d=5),
 ]

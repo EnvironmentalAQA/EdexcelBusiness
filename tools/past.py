@@ -291,6 +291,8 @@ def parse_qp(path):
     """-> labels [(pn, y, q, key, dup)], marks {label index: n}, texts {label index: str}, events [(pn, y, kind, val)], n_pages."""
     doc = pymupdf.open(path)
     labels, events, marks, texts = [], [], {}, {}
+    lead = {}                  # label index -> (pn, y) where the lead-in printed above its label starts ("Evaluate these two options")
+    pend, pend_at = "", None   # text after a part's marks line and before the next label: it belongs to the next part
     q, letter, end = 0, None, None
     seen = set()
     owner = None
@@ -310,15 +312,18 @@ def parse_qp(path):
             if m:
                 events.append((pn, y, "qtot", int(m.group(1)), int(m.group(2))))
                 owner = None
+                pend, pend_at = "", None
                 continue
             if re.search(r"TOTAL FOR SECTION|SECTION [A-D] BEGINS", t, re.I):
                 events.append((pn, y, "stot", t))
                 owner = None
+                pend, pend_at = "", None
                 continue
             m = re.match(r"^SECTION\s+([A-D])\s*$", t)
             if m and bold:
                 events.append((pn, y, "sec", m.group(1)))
                 owner = None
+                pend, pend_at = "", None
                 continue
             m = QRE.match(t)
             if m and bold and x < 90 and q < int(m.group(1)) <= q + 2 or (m and bold and x < 90 and int(m.group(1)) == q and m.group(2)):
@@ -329,6 +334,10 @@ def parse_qp(path):
                 seen.add((q, key))
                 labels.append((pn, y, q, key, dup))
                 owner = len(labels) - 1
+                if pend and labels[owner][2] == labels[owner - 1][2] if owner else False:
+                    texts[owner] = pend
+                    lead[owner] = pend_at
+                pend, pend_at = "", None
                 t = t[m.end():].strip()
                 if not t:
                     continue
@@ -343,6 +352,10 @@ def parse_qp(path):
                 seen.add((q, key))
                 labels.append((pn, y, q, key, dup))
                 owner = len(labels) - 1
+                if pend and labels[owner][2] == labels[owner - 1][2] if owner else False:
+                    texts[owner] = pend
+                    lead[owner] = pend_at
+                pend, pend_at = "", None
                 t = t[m.end():].strip()
                 if not t:
                     continue
@@ -353,21 +366,35 @@ def parse_qp(path):
                 seen.add((q, key))
                 labels.append((pn, y, q, key, dup))
                 owner = len(labels) - 1
+                if pend and labels[owner][2] == labels[owner - 1][2] if owner else False:
+                    texts[owner] = pend
+                    lead[owner] = pend_at
+                pend, pend_at = "", None
                 t = t[m.end():].strip()
                 if not t:
                     continue
             mm = MRE.search(t)
             if mm and l["x1"] > 430 and (l["spans"][-1]["bold"] or len(t) <= 5):
-                if owner is not None and not labels[owner][4]:
+                if owner is not None and owner >= 0 and not labels[owner][4]:
                     marks[owner] = marks.get(owner, 0) + int(mm.group(1))
                 t = t[:mm.start()].strip()
+                if owner is not None and owner >= 0 and not labels[owner][4] and t and not re.fullmatch(r"[.\s…]+", t):
+                    texts[owner] = texts.get(owner, "") + " " + t
+                if owner is not None and owner >= 0 and labels[owner][3]:
+                    owner = -1             # the part is closed: what follows waits for the next label
+                continue
+            if owner == -1:
+                if t and not re.fullmatch(r"[.\s…]+", t):
+                    pend += " " + t
+                    pend_at = pend_at or (pn, y)
+                continue
             if owner is not None and not labels[owner][4] and t and not re.fullmatch(r"[.\s…]+", t):
                 texts[owner] = texts.get(owner, "") + " " + t
         if end:
             break
     n = len(doc)
     doc.close()
-    return labels, marks, texts, events, end, n
+    return labels, marks, texts, events, end, n, lead
 
 
 # ----------------------------------------------------------------------------- mark schemes
@@ -466,7 +493,7 @@ def main():
         if "QP" not in fs or (only and f"{paper}-{series}" not in only):
             continue
         qp_path = os.path.join(SRC, fs["QP"])
-        labels, marks, texts, events, end, npg = parse_qp(qp_path)
+        labels, marks, texts, events, end, npg, lead = parse_qp(qp_path)
         if not labels:
             print(f"-- {CODE}/{paper} {series}: no questions found - skipped")
             continue
@@ -483,6 +510,7 @@ def main():
             """Where the crop that starts at label i ends: the next label (repeats included), section/total line, or paper end."""
             p0 = allpos[i]
             cands = [p for p in allpos[i + 1:] if p > p0 + 1][:1] + [p for p in stops if p > p0 + 1][:1]
+            cands += sorted(p for p in (pos(*v) for v in lead.values()) if p > p0 + 1)[:1]
             if not cands:
                 return None
             p = min(cands)
@@ -547,7 +575,7 @@ def main():
                     mine = [i for i in idx if labels[i][3] and labels[i][3][0] == L_]
                     sb = [{"part": L_, "marks": sum(marks.get(i, 0) for i in mine),
                            "text": re.sub(r"\s+", " ", " ".join(texts.get(i, "") for i in mine)).strip()}]
-                    groups.append((f"{qn:02d}{L_}", f"{qn}({L_})", sb, stem, (labels[i0][0], labels[i0][1]), stop_after(mine[-1]), ctx, L_))
+                    groups.append((f"{qn:02d}{L_}", f"{qn}({L_})", sb, stem, lead.get(i0, (labels[i0][0], labels[i0][1])), stop_after(mine[-1]), ctx, L_))
             for gid, glabel, subs, gstem, st, sp, ctx, L_ in groups:
                 mk = sum(s["marks"] for s in subs)
                 total += mk

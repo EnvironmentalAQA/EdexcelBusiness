@@ -17,7 +17,7 @@ def secs_of(it, paper):
     for k, v in sorted(HEADING.items(), key=lambda kv: -len(kv[0])):
         if k.lower() in h:
             return v if isinstance(v, tuple) else (v,)
-    return {"01": (1, 3), "02": (2, 4), "03": (1, 2, 3, 4)}[paper]
+    return {"01": (1, 4), "02": (2, 3), "03": (1, 2, 3, 4)}[paper]
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEXT = os.path.join(ROOT, "text")

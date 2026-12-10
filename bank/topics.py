@@ -157,3 +157,27 @@ for i, (code, slug, name, sec, summary, kw) in enumerate(_T):
                    "order": i, "option": None, "group": s["group"], "rps": []})
 BY_SLUG = {t["slug"]: t for t in TOPICS}
 assert len(BY_SLUG) == len(TOPICS)
+
+# Wording the real 9BS0 papers use that the topic keywords above miss (calculations and context phrases); appended to each topic's kw.
+EXTRA_KW = {
+    "market-research": [(r"product orientation|market orientation|adds? value|percentage growth|growth in (the )?(number|sales|total)|sales .{0,30}predicted|passenger numbers|subscribers", 4)],
+    "marketing-mix": [(r"tickets online|selling .{0,20}online|customer experience|cut prices|own label|quality is a source", 3)],
+    "global-marketing": [(r"polycentric|ethnocentric|geocentric", 8)],
+    "global-expansion": [(r"choose to locate|manufacture .{0,40} in (japan|china|the uk)|costs of production above|saturated markets?|trade internationally|restaurants operating in|enter(ing)? .{0,20}market", 5)],
+    "multinationals": [(r"corporation tax|locating there", 5)],
+    "the-market": [(r"percentage change in quantity demanded", 6)],
+    "motivation-leadership": [(r"transformational leadership|financial incentives|non-financial|employee performance", 6)],
+    "staffing-organisation": [(r"flexible working|hourly wage", 5)],
+    "resource-management": [(r"labour cost per|productivity", 5)],
+    "entrepreneurs": [(r"private limited company|business objective tesco", 5)],
+    "objectives-strategy": [(r"distinctive capability|business objective|ansoff|aims? to (regain|become)|market leader", 5)],
+    "business-growth": [(r"rapid growth|join forces|market share of the global", 5)],
+    "managing-finance": [(r"profitability|improve .{0,20}profit|cutting costs|cash.?flow|finances more effectively", 5)],
+    "raising-finance": [(r"methods of finance|raising finance|means of raising|start-up capital", 6)],
+    "external-influences": [(r"changes in the uk economy|exchange rate|us dollar to the", 6)],
+    "competitiveness": [(r"competitive advantage|competitive environment|more competitive", 5)],
+    "influences-decisions": [(r"socially responsible|shareholder returns|corporate timescales", 6)],
+    "globalisation": [(r"specialisation", 5)],
+}
+for _t in TOPICS:
+    _t["kw"] = list(_t["kw"]) + EXTRA_KW.get(_t["slug"], [])

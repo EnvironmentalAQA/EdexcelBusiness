@@ -2,7 +2,8 @@
   Papers 1 and 2: SECTION A Question 1 and SECTION B Question 2, each a set of extracts and parts (a) 4, (b) 4, (c) 10, (d) 12, (e) 20.
                   Sets use the practice cases written for the paper first; when they run out, a section is made of five short-context
                   questions with the same marks (4, 4, 10, 12, 20) from the paper's themes.
-  Paper 3:        SECTION A Question 1 and SECTION B Question 2, each a practice context with (a) 8, (b) 10, (c) 12, (d) 20.
+  Paper 3:        SECTION A Question 1 and SECTION B Question 2, each a practice context with (a) 8, (b) 10, (c) 12, (d) 20;
+                  after the first sets, contexts come back in pairings not used before.
 Least-used first; reproducible (seeded)."""
 import random
 from collections import Counter, defaultdict
@@ -72,8 +73,23 @@ def assemble(paper, n, questions, used, cases, seed=0):
     rng = random.Random(1000 * paper + n + seed)
     qs, sections, ok = [], [], True
     cs = cases_of(questions, paper, cases)
+    pair = None
+    if paper == 3 and len(cs) >= 2:
+        # Paper 3: two contexts per set; once each has been used, sets pair them in combinations not used before
+        order = sorted(cs, key=lambda c: (used["case:" + c], c))
+        for i_, a_ in enumerate(order):
+            for b_ in order[i_ + 1:]:
+                if not used["pair:" + "+".join(sorted((a_, b_)))]:
+                    pair = [a_, b_]
+                    break
+            if pair:
+                break
+        if pair:
+            used["pair:" + "+".join(sorted(pair))] += 1
     for k, S in enumerate("AB", 1):
         fresh = sorted((c for c in cs if not used["case:" + c]), key=lambda c: (c, rng.random()))
+        if pair:
+            fresh = [pair[k - 1]]
         if fresh:
             c = fresh[0]
             used["case:" + c] += 1
