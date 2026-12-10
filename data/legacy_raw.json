@@ -1,0 +1,2175 @@
+[
+ {
+  "unit": "6BS01",
+  "series": "JUN16",
+  "qp": "LEG-6BS01-QP-JUN16.pdf",
+  "ms": "LEG-6BS01-MS-JUN16.pdf",
+  "ins": null,
+  "total": 70,
+  "items": [
+   {
+    "id": "L-6BS01-JUN16-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "Jack Stocker is 10 years old. Recently Jack sold 80 blueberry cakes at a price of 75p each. The cost of ingredients was £25 and Jack’s father, David, estimated that total expenses were £5.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "What was Jack’s operating profit margin? A £30 B £35 C 50% D 58.3% Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer (show your workings)."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6BS01-JUN16-01.png",
+    "size": [
+     794,
+     432
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6BS01-JUN16-01-ms.png",
+    "ms_size": [
+     711,
+     346
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN16-02",
+    "q": 2,
+    "marks": 4,
+    "stem": "In 2013, the UK supermarket chain Tesco cut prices on essential items such as bread, eggs and milk by 24%. Morrisons responded with price cuts averaging 17%.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "This is best described as an example of A competitive pricing B market orientation C cost plus pricing D adding value Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-6BS01-JUN16-02.png",
+    "size": [
+     794,
+     414
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6BS01-JUN16-02-ms.png",
+    "ms_size": [
+     711,
+     429
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN16-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "SurveyMonkey.com creates and publishes online surveys. When conducting a survey, the size of the sample can sometimes be reduced to save time and money.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "The above choice is best described as A a trade-off B an opportunity cost C bias D test marketing Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-6BS01-JUN16-03.png",
+    "size": [
+     794,
+     437
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6BS01-JUN16-03-ms.png",
+    "ms_size": [
+     711,
+     403
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN16-04",
+    "q": 4,
+    "marks": 4,
+    "stem": "In January 2014, Andy Taylor, the Chief Executive of Enterprise car hire company, told all employees in every branch that they had to use the customer satisfaction measure. Andy insisted on this.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Andy’s leadership style can be described as A paternalistic B democratic C autocratic D theory Y Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "L-6BS01-JUN16-04.png",
+    "size": [
+     794,
+     465
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6BS01-JUN16-04-ms.png",
+    "ms_size": [
+     711,
+     428
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN16-05",
+    "q": 5,
+    "marks": 4,
+    "stem": "In May 2005, Duncan Goose set up Global Ethics Ltd, which produces and sells the drink One Water. The website of the business has the statement ‘The world’s poor are our shareholders’.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "This statement might best be described as showing A limited liability B a social purpose C a profit motive D market segmentation Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "L-6BS01-JUN16-05.png",
+    "size": [
+     794,
+     429
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6BS01-JUN16-05-ms.png",
+    "ms_size": [
+     711,
+     436
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN16-06",
+    "q": 6,
+    "marks": 4,
+    "stem": "In 2011, retail expert Mary Portas warned that small shops in the UK will ‘disappear forever’. Mary argued that this was because of supply factors.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Which of the following is not a supply factor that could affect small shop owners? A Rents B Planning regulations C Council taxation (Business Rates) D Fashion, tastes and preferences Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "L-6BS01-JUN16-06.png",
+    "size": [
+     794,
+     408
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6BS01-JUN16-06-ms.png",
+    "ms_size": [
+     711,
+     399
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN16-07",
+    "q": 7,
+    "marks": 4,
+    "stem": "ChildrenSalon is a high fashion retailer that operates in a UK niche market.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Which of the following statements about niche markets is not true? A Firms will not have much competition B Consumers may not have the same tastes as those in a mass market C Prices are usually lower D Quality and reliability are more important Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "L-6BS01-JUN16-07.png",
+    "size": [
+     794,
+     387
+    ],
+    "ms_page": 7,
+    "ms_img": "L-6BS01-JUN16-07-ms.png",
+    "ms_size": [
+     711,
+     433
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN16-08",
+    "q": 8,
+    "marks": 4,
+    "stem": "In February 2014, the UK unemployment rate fell to 6.9%.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Lower unemployment rates are most likely to cause a rise in the growth of the A gross profits of a business B sales revenue of a business C net profits of a business D sales volumes of a business Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer. TOTAL FOR SECTION A = 32 MARKS SECTION B Answer ALL questions in this section. You are advised to spend 45 minutes on this section. Evidence A Speed One Sports 2014 Tony Di Ponio left Italy at the age of four when his father decided the family should move to Birmingham, England. Tony is now 35, married with two children and owns and manages Speed One Sports, a business with an annual turnover in excess of £2m. Tony ‘failed’ at secondary school. He gained low GCSE grades – seven grade Ds, two Es and one F. Later though, his fortunes changed. At the age of 18, after studying a BTEC Foundation Course in Business Administration at Halesowen College, Tony started work as a Sports Development Administrator for Birmingham City Council, earning £12 000 a year. In the evenings Tony offered badminton classes and charged £10 an hour. Within three years, Tony’s passion and abilities were recognised by the Council and he was promoted and (Source: © 2014 speed one sports) earning a salary of £30 000. However, working for the Council did not prove challenging enough for Tony. He lost his enthusiasm and wanted something more stimulating. So, in 1998 using his own savings, a small bank loan and £20 000 he borrowed from his father-in law, Ken, he set up his own business – a children’s soft play centre. This business failed within 12 months and Tony lost over £70 000. In 1999 Tony decided to set up another company offering a range of sports coaching services under the brand name Little Tone Promotions. Coaching was offered in a range of sports: athletics, badminton, cricket, dance, gymnastics and football. In 2010, determined to achieve even more success, Tony started Speed One Sports. He opened a small factory in Birmingham, printing and stitching school logos on sports clothing for schools. He used quality supplies imported from a Nike wholesaler in the US. The printing and stitching were carried out by three production staff. Tony paid himself a salary of £3 000 per month. By 2012, Speed One Sports had developed into a multi-product business, which used a range of supplies sourced from Adidas, Fruit of the Loom, HH Workwear Wilson as well as Nike. By May 2014 Speed One Sports Ltd also offered: • Corporate and work wear • Engraved sports trophies • Promotional gifts like key rings, mugs, and stationery • Sports funding consultancy • Entertainment and awards promotions Speed One Sports Ltd employs over 50 staff, across three factories and in one separate city centre office. It provides sportswear and coaching to over 100 primary and secondary schools in the West Midlands. Tony’s annual salary exceeds £100 000 a year, he lives in a house worth over £1m, owns a high performance vintage Porsche motor car and two Mercedes A class cars. Yet Speed One Sports Ltd is not all about making money. Every month in the school year, all staff provide free business, careers and enterprise workshops to client schools. Tony comments: ‘We do this because having an enthusiasm for enterprise is the future for the young people of this country’. (Sources: adapted from http://www.littletone.co.uk/http://www.speedonesports.com/ Interview with Tony Di Ponio on 29 Jan 2014 MisterWhat Copyright © 2011-2015)"
+     }
+    ],
+    "shared": false,
+    "page": 9,
+    "pages": [
+     9,
+     10,
+     11
+    ],
+    "img": "L-6BS01-JUN16-08.png",
+    "size": [
+     794,
+     1855
+    ],
+    "ms_page": 7,
+    "ms_img": "L-6BS01-JUN16-08-ms.png",
+    "ms_size": [
+     711,
+     464
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN16-09",
+    "q": 9,
+    "marks": 6,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Analyse two non-price factors that could affect the supply of Speed One Sports Ltd’s products and/or services."
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6BS01-JUN16-09.png",
+    "size": [
+     794,
+     95
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6BS01-JUN16-09-ms.png",
+    "ms_size": [
+     711,
+     379
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN16-10",
+    "q": 10,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Using the case study, explain one reason why it might be important for Tony to be self-confident."
+     }
+    ],
+    "shared": false,
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "L-6BS01-JUN16-10.png",
+    "size": [
+     794,
+     91
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6BS01-JUN16-10-ms.png",
+    "ms_size": [
+     711,
+     340
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN16-11",
+    "q": 11,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Assess whether profit is a key motive for Tony as the owner of Speed One Sports Ltd."
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "L-6BS01-JUN16-11.png",
+    "size": [
+     794,
+     74
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6BS01-JUN16-11-ms.png",
+    "ms_size": [
+     711,
+     515
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN16-12",
+    "q": 12,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Evaluate how useful break-even analysis is likely to be to Speed One Sports Ltd."
+     }
+    ],
+    "shared": false,
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "L-6BS01-JUN16-12.png",
+    "size": [
+     794,
+     74
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6BS01-JUN16-12-ms.png",
+    "ms_size": [
+     711,
+     464
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN16-13",
+    "q": 13,
+    "marks": 12,
+    "stem": "Assess the extent to which each of the following might affect Speed One Sports Ltd:",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "a rise in UK inflation"
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "text": "an appreciation in the exchange rate of pound sterling (£). TOTAL FOR SECTION B = 38 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 16,
+    "pages": [
+     16,
+     17
+    ],
+    "img": "L-6BS01-JUN16-13.png",
+    "size": [
+     794,
+     266
+    ],
+    "ms_page": 11,
+    "ms_img": "L-6BS01-JUN16-13-ms.png",
+    "ms_size": [
+     711,
+     813
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6BS01",
+  "series": "JUN17",
+  "qp": "LEG-6BS01-QP-JUN17.pdf",
+  "ms": "LEG-6BS01-MS-JUN17.pdf",
+  "ins": null,
+  "total": 70,
+  "items": [
+   {
+    "id": "L-6BS01-JUN17-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "Award-winning entrepreneurs Holly Tucker and Sophie Cornish founded notonthehighstreet.com . The business started in 2006 in their kitchen.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Which one of the following may be described as an entrepreneurial characteristic? A Resilience B Works independently C Social purpose D Able to work from home Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6BS01-JUN17-01.png",
+    "size": [
+     794,
+     411
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6BS01-JUN17-01-ms.png",
+    "ms_size": [
+     690,
+     445
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN17-02",
+    "q": 2,
+    "marks": 4,
+    "stem": "The first ever Lego toy figure in a wheelchair was launched at the Nuremberg and London toy fairs in January 2016. Lego decided to manufacture the toy in response to a letter signed by over 20,000 customers.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "This is best described as an example of A a margin of safety B market orientation C a product trial D adding value Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-6BS01-JUN17-02.png",
+    "size": [
+     794,
+     450
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6BS01-JUN17-02-ms.png",
+    "ms_size": [
+     690,
+     446
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN17-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "Ratchet Clothing Ltd designs and makes urban streetwear for young people. In October 2013, it posted operating profits of £123 000. In October 2014, operating profits had increased to £392 000. Sales revenue in October 2013 was £615 000; by October 2014, sales revenue increased to £1 960 000.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Which one of the following is correct? A Contribution increased by £1 345 000 B Gross profit was £1 568 000 C Operating profit margins remained the same D Ratchet Clothing Ltd ’s prices increased Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer (show your workings). QUESTION 4 BEGINS ON THE NEXT PAGE."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-6BS01-JUN17-03.png",
+    "size": [
+     794,
+     583
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6BS01-JUN17-03-ms.png",
+    "ms_size": [
+     690,
+     363
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN17-04",
+    "q": 4,
+    "marks": 4,
+    "stem": "In January 2016 Tim Cook, Apple ’s Chief Executive, announced record profits of $53.4bn and record sales revenue of $234bn. Apple’s growth 2011-2015 250 200 150 $bn 100 2011 2012 2013 2014 2015 Fiscal year Revenue ($bn) (Source: http://www.telegraph.co.uk/technology/ apple/11959016/Apple-reports-biggest-annual-profit-in-history.html)",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "The growth in Apple ’s sales revenue, as shown in the chart above, could be explained by an increase in each of the following, except A repeat purchases B contribution C market size D prices Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "L-6BS01-JUN17-04.png",
+    "size": [
+     794,
+     885
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6BS01-JUN17-04-ms.png",
+    "ms_size": [
+     690,
+     479
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN17-05",
+    "q": 5,
+    "marks": 4,
+    "stem": "In October 2014, HSBC launched its online Business Plan Tool to support owners of small businesses with their applications for a bank loan.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "A business plan can also usually support A limited liability B margin of safety C trade credit D market segmentation Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "L-6BS01-JUN17-05.png",
+    "size": [
+     794,
+     421
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6BS01-JUN17-05-ms.png",
+    "ms_size": [
+     690,
+     560
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN17-06",
+    "q": 6,
+    "marks": 4,
+    "stem": "In the autumn of 2015, Disney created a massive demand amongst children across the world for Star Wars merchandise. This led to there being a great interest in, and demand for, the movie when it was released just before Christmas 2015.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "The above is best described as an example of the non-price demand factor A complements B income C availability of substitutes D improvements in technology Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "L-6BS01-JUN17-06.png",
+    "size": [
+     794,
+     457
+    ],
+    "ms_page": 7,
+    "ms_img": "L-6BS01-JUN17-06-ms.png",
+    "ms_size": [
+     690,
+     482
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN17-07",
+    "q": 7,
+    "marks": 4,
+    "stem": "In 2009 the exchange rate for £ sterling averaged 8 Danish Krone. In January 2016, the £ sterling was worth 10 Danish Krone.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "This could have led to A an increase in the demand for UK chocolate bars exported to Denmark B an increase in the number of Danish people visiting the UK C a fall in the volume of exports of dairy products from Denmark to the UK D an increase in the number of UK tourists visiting Denmark Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "L-6BS01-JUN17-07.png",
+    "size": [
+     794,
+     436
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6BS01-JUN17-07-ms.png",
+    "ms_size": [
+     690,
+     482
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN17-08",
+    "q": 8,
+    "marks": 4,
+    "stem": "In November 2015, the UK inflation rate was 1.1%.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Lower inflation rates are most likely to cause a UK business to have an increase in A uncertainty B demand for exports C interest rates D import costs Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer. TOTAL FOR SECTION A = 32 MARKS SECTION B Answer ALL questions in this section. You are advised to spend 45 minutes on this section. Evidence A Arrive ‘n’ Shine 2016 Dean Moore left school at the age of 16 to work for his father, Ted. Ted owned Rams Ltd , a business that rinsed and cleaned empty refuse bins for residents across the city of Derby. Ted knew that his son had the right attitude to do well ‘working with his hands’ rather than studying. Dean was a well-liked, friendly individual for whom nothing was too much trouble. After passing his driving test just a few days after his 17th birthday in January 2008, Dean decided to increase his income by being employed as a window cleaner for Sparkle , a well-established company in Derby. However, employment gave him some problems. Dean would often work a 12-hour day, five days a week cleaning windows; he was expected to clean the windows in the traditional way – using dangerous aluminium ladders up to seven metres in length, sometimes contravening the Health and Safety Executive 2005 Working At Height Regulations. Dean eventually began to lose interest in working for Sparkle . As a father himself he decided he wanted to be safer, have more flexibility and purpose to his life. So in January 2014 he used his savings of £5 000 to set up his own window cleaning business – Arrive ‘n’ Shine . Dean uses deionised water-fed poles that are supplied from a 350 litre tank in his van. This system is safer as Dean does not need to use ladders and windows are cleaner because the thin film of salts that you get from dried tap water is not there. Largely thanks to word-of-mouth advertising, Arrive ‘n’ Shine now has over 300 properties on its books, covering a 15-mile radius around Derby, including commercial properties such as the popular Motorpoint car sales showroom. (Source: adapted from an interview with Dean More on 26 January 2016) Evidence B Typical monthly budget for Arrive ‘n’ Shine £s Receipts Residential sales* 2 400 Commercial sales** 200 Total 2 600 Expenditure/payments Labour costs 1 600 Stock: deionised water 150 Consumables: brushes, carbon filters, membranes 100 Vehicle fuel 150 Marketing, communications, admin Insurances (vehicle and public liability) Total 2 080 Balance (profit) 520 (Source: adapted from an interview with Dean More on 26 January 2016)"
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11,
+     12,
+     13
+    ],
+    "img": "L-6BS01-JUN17-08.png",
+    "size": [
+     794,
+     1908
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6BS01-JUN17-08-ms.png",
+    "ms_size": [
+     690,
+     477
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN17-09",
+    "q": 9,
+    "marks": 6,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Analyse two non-price factors that could affect the supply of Arrive ’n’ Shine ’s services."
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "L-6BS01-JUN17-09.png",
+    "size": [
+     794,
+     74
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6BS01-JUN17-09-ms.png",
+    "ms_size": [
+     690,
+     385
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN17-10",
+    "q": 10,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Using the case study, explain how Dean’s business, Arrive ’n’ Shine , adds value."
+     }
+    ],
+    "shared": false,
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "L-6BS01-JUN17-10.png",
+    "size": [
+     794,
+     89
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6BS01-JUN17-10-ms.png",
+    "ms_size": [
+     690,
+     295
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN17-11",
+    "q": 11,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Evaluate the importance of income as a key motive for Dean to become an entrepreneur."
+     }
+    ],
+    "shared": false,
+    "page": 16,
+    "pages": [
+     16
+    ],
+    "img": "L-6BS01-JUN17-11.png",
+    "size": [
+     794,
+     95
+    ],
+    "ms_page": 11,
+    "ms_img": "L-6BS01-JUN17-11-ms.png",
+    "ms_size": [
+     690,
+     452
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN17-12",
+    "q": 12,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Evaluate why product trials might be useful to Arrive ‘n’ Shine ."
+     }
+    ],
+    "shared": false,
+    "page": 17,
+    "pages": [
+     17
+    ],
+    "img": "L-6BS01-JUN17-12.png",
+    "size": [
+     794,
+     76
+    ],
+    "ms_page": 12,
+    "ms_img": "L-6BS01-JUN17-12-ms.png",
+    "ms_size": [
+     690,
+     556
+    ]
+   },
+   {
+    "id": "L-6BS01-JUN17-13",
+    "q": 13,
+    "marks": 12,
+    "stem": "Assess the likely value of each of the following to Arrive ‘n’ Shine :",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "trade credit"
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "text": "an overdraft TOTAL FOR SECTION B = 38 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 18,
+    "pages": [
+     18,
+     19
+    ],
+    "img": "L-6BS01-JUN17-13.png",
+    "size": [
+     794,
+     262
+    ],
+    "ms_page": 13,
+    "ms_img": "L-6BS01-JUN17-13-ms.png",
+    "ms_size": [
+     690,
+     801
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6BS02",
+  "series": "JUN16",
+  "qp": "LEG-6BS02-QP-JUN16.pdf",
+  "ms": "LEG-6BS02-MS-JUN16.pdf",
+  "ins": null,
+  "total": 70,
+  "items": [
+   {
+    "id": "L-6BS02-JUN16-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "London Wasps plays Rugby Union at Adams Park, a ground with a capacity of 10,000. All tickets are sold for every game. If London Wasps raised the ticket price by 5%, its revenue is most likely to A increase, as demand is price inelastic B increase, as demand is price elastic C decrease, as demand is price inelastic D decrease, as demand is price elastic Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6BS02-JUN16-01.png",
+    "size": [
+     794,
+     417
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6BS02-JUN16-01-ms.png",
+    "ms_size": [
+     690,
+     590
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN16-02",
+    "q": 2,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Reckitt Benckiser manufactures a range of health and hygiene products. It would benefit from using the Boston Matrix if it has A problems finding the right distribution channels B a wide product portfolio that needs careful management C only one product with fast rising sales D a fall in sales across its whole product range Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-6BS02-JUN16-02.png",
+    "size": [
+     794,
+     380
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6BS02-JUN16-02-ms.png",
+    "ms_size": [
+     690,
+     548
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN16-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Ebac, a small-scale electronics manufacturer, is likely to base its marketing objectives on all of the following except A market research B sales forecasts C mass marketing D profit forecasts Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-6BS02-JUN16-03.png",
+    "size": [
+     794,
+     380
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6BS02-JUN16-03-ms.png",
+    "ms_size": [
+     690,
+     503
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN16-04",
+    "q": 4,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Nissan introduced a rotating seat to assist car production after a suggestion by an employee. This helped reduce manufacturing time. This is an example of A Taylor’s motivation theory B capacity utilisation C stock control D Kaizen Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "L-6BS02-JUN16-04.png",
+    "size": [
+     794,
+     416
+    ],
+    "ms_page": 7,
+    "ms_img": "L-6BS02-JUN16-04-ms.png",
+    "ms_size": [
+     690,
+     520
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN16-05",
+    "q": 5,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Faulty car ignition switches at General Motors led to a product recall of 2.6 million vehicles in 2014. Which element of the design mix does this relate to? A Function B Aesthetics C Economic manufacture D Trademarks Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "L-6BS02-JUN16-05.png",
+    "size": [
+     794,
+     380
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6BS02-JUN16-05-ms.png",
+    "ms_size": [
+     690,
+     473
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN16-06",
+    "q": 6,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "In the fast changing marketplace for smartphones, too much cash tied up in stock can be a problem. All of the following would minimise this problem except A JIT management B short product development lead times C using common components in each model D inadequate market research Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer. TOTAL FOR SECTION A = 24 MARKS SECTION B Answer ALL questions in this section. You are advised to spend 45 minutes on this section. Evidence A Too much co-operation? The Co-operative Group (Co-op) is a British based mutual – a business owned by its members, that divides profits between them. The Co-op has its origins in the mid-19th century and is widely respected for its ethical stance, having regularly been voted amongst the most trusted of businesses by its customers. It has strong links with the Fairtrade movement. In April 2014, Co-op announced losses for the year of over £2.5 bn, over half of which came from its banking business. The Co-op’s Board of Directors is dominated by ordinary members, many of whom lack business expertise. It recently embarked on an expansion strategy which included buying up 600 branches of Lloyds Bank, a £1.6 bn purchase of the Somerfield food retail group, and a takeover of the Britannia Building Society who specialise in savings and mortgages. The Co-op has been selling off profitable farmland and its pharmacy chain, said to be worth £600 m. A new slimmed down structure has been proposed, which will concentrate on bringing in experienced business people to the Co-op’s Board of Directors. In 2013 the number of bank branches was cut by nearly 10% and staff numbers reduced by 1,000. The Co-op’s ethical policies range from stances on human rights to animal welfare and the environment. Its banking business restricts financing certain business sectors or activities (such as funding companies manufacturing or selling weapons), whilst at the same time it commits to provide finance to those organisations making a positive contribution to social and environmental causes. The Co-op is owned by its eight million members who vote on who runs the 80 independent local societies. Each society then appoints members to the seven regional boards and from these the main Board of Directors is elected. Organisational Structure of the Co-op Main Board of Directors 7 Regional Boards 80 Independent Local Societies 8 million members The Co-op’s favourable rating with consumers compares well when measured against other retailers. It will need to seek lenders to fund its remaining losses and capital expansion plans. However, this may prove difficult and costly given its recent poor financial performance. Other financial institutions may not be prepared to continue to support the Co-op if it does not adopt a better financial model. (Source: adapted from articles by The Sunday Times Business 13.04.2014. Co-op woes mount as losses top £2.5bn. Iain Day The Sunday Times Agenda 13.04.2014, Co-op’s ‘ungovernables’ must accept change http://www.co-operative.coop/corporate/aboutus/ourhistory/2001present)"
+     }
+    ],
+    "shared": false,
+    "page": 7,
+    "pages": [
+     7,
+     8,
+     9
+    ],
+    "img": "L-6BS02-JUN16-06.png",
+    "size": [
+     794,
+     1834
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6BS02-JUN16-06-ms.png",
+    "ms_size": [
+     690,
+     562
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN16-07",
+    "q": 7,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Badly managed cash flow may lead to the failure of businesses. Explain one way in which a business such as the Co-operative Group can improve its cash flow."
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "L-6BS02-JUN16-07.png",
+    "size": [
+     794,
+     127
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6BS02-JUN16-07-ms.png",
+    "ms_size": [
+     690,
+     376
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN16-08",
+    "q": 8,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Explain one reason why the appointment of an experienced Human Resources Director to the Co-operative Group’s Main Board of Directors may lead to lower recruitment costs."
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "L-6BS02-JUN16-08.png",
+    "size": [
+     794,
+     112
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6BS02-JUN16-08-ms.png",
+    "ms_size": [
+     690,
+     355
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN16-09",
+    "q": 9,
+    "marks": 6,
+    "stem": "Explain one drawback of each of the following methods of contingency finance for the Co-operative Group",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Loan"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Supplier credit terms."
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6BS02-JUN16-09.png",
+    "size": [
+     794,
+     210
+    ],
+    "ms_page": 11,
+    "ms_img": "L-6BS02-JUN16-09-ms.png",
+    "ms_size": [
+     690,
+     534
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN16-10",
+    "q": 10,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Assess whether or not the Co-operative Group’s ethical trading stance will enable it to avoid business failure."
+     }
+    ],
+    "shared": false,
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "L-6BS02-JUN16-10.png",
+    "size": [
+     794,
+     91
+    ],
+    "ms_page": 12,
+    "ms_img": "L-6BS02-JUN16-10-ms.png",
+    "ms_size": [
+     690,
+     718
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN16-11",
+    "q": 11,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Evaluate the merits of creating a centralised organisational structure for the Co-operative Group."
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "L-6BS02-JUN16-11.png",
+    "size": [
+     794,
+     95
+    ],
+    "ms_page": 13,
+    "ms_img": "L-6BS02-JUN16-11-ms.png",
+    "ms_size": [
+     690,
+     784
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN16-12",
+    "q": 12,
+    "marks": 14,
+    "stem": "In 2013 the Co-operative Group made a number of its staff redundant. Assess how each of the following may help the Co-operative Group keep its remaining staff motivated.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 7,
+      "text": "Flexible working"
+     },
+     {
+      "part": "b",
+      "marks": 7,
+      "text": "Performance-related pay TOTAL FOR SECTION B = 46 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 15,
+    "pages": [
+     15,
+     16
+    ],
+    "img": "L-6BS02-JUN16-12.png",
+    "size": [
+     794,
+     291
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6BS02",
+  "series": "JUN17",
+  "qp": "LEG-6BS02-QP-JUN17.pdf",
+  "ms": "LEG-6BS02-MS-JUN17.pdf",
+  "ins": null,
+  "total": 70,
+  "items": [
+   {
+    "id": "L-6BS02-JUN17-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Nissan’s UK car plant is the most productively efficient in the UK, manufacturing more than 500,000 vehicles a year. This productive efficiency is most likely because A the technology used was last changed 25 years ago B Nissan has a high labour force turnover C Nissan has a trained and skilled labour force D the rate of interest on loans has increased Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6BS02-JUN17-01.png",
+    "size": [
+     794,
+     420
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6BS02-JUN17-01-ms.png",
+    "ms_size": [
+     690,
+     526
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN17-02",
+    "q": 2,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "The NHS dentistry firm ‘My dentist’ charges £50 per patient and each dentist treats 50 patients a week. This price is expected to rise to £60 per patient with a price elasticity of demand of –0.2. What would be the new number of patients per dentist per week? A 48 B 52 C 46 D 54 Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer (show your workings)."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-6BS02-JUN17-02.png",
+    "size": [
+     794,
+     456
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6BS02-JUN17-02-ms.png",
+    "ms_size": [
+     690,
+     440
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN17-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "The Kingston Hotel keeps its labour costs under control by operating a system of flexible working. Which one of the following is most likely to achieve flexible working for the hotel? A Staff choose their own hours B Staff hours are related to the level of demand C Staff wage rates are related to the previous day’s turnover D A fixed number of staff are employed each day Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-6BS02-JUN17-03.png",
+    "size": [
+     794,
+     441
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6BS02-JUN17-03-ms.png",
+    "ms_size": [
+     690,
+     587
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN17-04",
+    "q": 4,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "In its first year of trading, SE Electricals had cash flow problems, even though it was making a profit. To correct these cash flow problems SE Electricals should A allow customers more time to pay B obtain a loan from a bank C reduce customer credit terms D pay suppliers more quickly Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer (show your workings)."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "L-6BS02-JUN17-04.png",
+    "size": [
+     794,
+     433
+    ],
+    "ms_page": 7,
+    "ms_img": "L-6BS02-JUN17-04-ms.png",
+    "ms_size": [
+     690,
+     565
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN17-05",
+    "q": 5,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Apple, the iPhone producer, is facing increased competition from rivals such as Samsung. The most likely way for Apple to stay ahead of its rivals is by reducing A its product development lead time B the number of Apple retail outlets C the number of apps available for the iPhone D the amount spent on research and development Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "L-6BS02-JUN17-05.png",
+    "size": [
+     794,
+     420
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6BS02-JUN17-05-ms.png",
+    "ms_size": [
+     690,
+     629
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN17-06",
+    "q": 6,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Amazon, the online retailer, announced record breaking sales over the Christmas period in 2015. This could be due to all of the following except A more people using smartphones to do their shopping B a super-fast delivery service offered in 20 cities C a wider range of goods on offer D a reduction in retailer purchasing power Answer"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain your answer. TOTAL FOR SECTION A = 24 MARKS SECTION B Answer ALL the questions in this section. You are advised to spend 45 minutes on this section. Evidence A COUNTING THE COSTS OF DISCOUNTING Sports Direct is the UK’s biggest sportswear retailer as measured by sales and profit. In December 2015 half-yearly sales had increased by 7.6% and profit by 3.6% from its 440 UK stores. Sports Direct operates in 20 European countries and has a brand portfolio that includes Dunlop, Slazenger, Everlast and Karrimor. Sports Direct’s trading has been in line with management expectations but the Stock Exchange was not impressed by this and the share price fell by nearly 11%. Sports Direct saw 2016 as an important year for trading. There were many sales opportunities arising from the Olympic Games and the European Football Championship in which England, Wales, Northern Ireland and the Republic of Ireland competed. Founder, Mike Ashley, built Sports Direct on being cheaper than its rivals and this is seen in stores where almost all goods seem a bargain. This discounting is the most obvious tactic; at its flagship store in London only 87 of its 3,218 men’s styles of trainers were not discounted. Sometimes new price labels are put on top of old labels making it difficult to see the original price. Sports Direct’s own brand trainers, such as Sondico, are often labelled as 20% off. It is not clear that they have ever been on sale at the higher price. Consumer expert Deborah Parry said, “it is quite clear that Sports Direct’s labelling is not providing sufficient information”. Government legislation states that before discounting, all goods should have been available in a store for the previous 28 days at a higher price. Sports Direct may have lost touch with its customers by stocking too many own brand goods. These are not well known by European customers who prefer better known brands, such as Adidas. Sports Direct was accused of subjecting its distribution centre staff to a harsh disciplinary code that included bag searches and introduced penalties for excessive chatting, time wasting and errors. Employees walk up to 20 miles each shift to move boxes and clothing. There is little automation because labour is cheap. Criticism has come from the Institute of Directors and even Sports Direct’s own shareholders. In Parliament, a Labour party spokesman accused the business of operating a “culture of fear”. Sports Direct says it is addressing concerns, including the time taken for security checks. (Source: adapted from the Sports Direct website, The Times newspaper, 11 December 2015 and The Guardian newspaper, 11 December 2015)"
+     }
+    ],
+    "shared": false,
+    "page": 7,
+    "pages": [
+     7,
+     8
+    ],
+    "img": "L-6BS02-JUN17-06.png",
+    "size": [
+     794,
+     1446
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6BS02-JUN17-06-ms.png",
+    "ms_size": [
+     690,
+     550
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN17-07",
+    "q": 7,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Explain one reason why retained profit might be important to Sports Direct."
+     }
+    ],
+    "shared": false,
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "L-6BS02-JUN17-07.png",
+    "size": [
+     794,
+     93
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN17-08",
+    "q": 8,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Explain one reason why the promotion of trainers, as used by Sports Direct in its stores, may not meet consumer protection legislation."
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "L-6BS02-JUN17-08.png",
+    "size": [
+     794,
+     99
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN17-09",
+    "q": 9,
+    "marks": 6,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Analyse why Sports Direct might have used mass marketing as a strategy for growth."
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "L-6BS02-JUN17-09.png",
+    "size": [
+     794,
+     93
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN17-10",
+    "q": 10,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Assess the likely impact of Sports Direct’s alleged harsh disciplinary code on the motivation of its distribution centre workers."
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6BS02-JUN17-10.png",
+    "size": [
+     794,
+     98
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN17-11",
+    "q": 11,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Evaluate whether Sports Direct should rely on its own brand goods as a way of increasing sales."
+     }
+    ],
+    "shared": false,
+    "page": 13,
+    "pages": [
+     13,
+     14
+    ],
+    "img": "L-6BS02-JUN17-11.png",
+    "size": [
+     794,
+     154
+    ]
+   },
+   {
+    "id": "L-6BS02-JUN17-12",
+    "q": 12,
+    "marks": 14,
+    "stem": "Evaluate how major sportswear retailers, such as Sports Direct, could benefit from using:",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 7,
+      "text": "historical budgets to plan labour costs"
+     },
+     {
+      "part": "b",
+      "marks": 7,
+      "text": "zero-based budgets to plan for the cost of installing a new computerised stock control system. TOTAL FOR SECTION B = 46 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 15,
+    "pages": [
+     15,
+     16
+    ],
+    "img": "L-6BS02-JUN17-12.png",
+    "size": [
+     794,
+     293
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6BS03",
+  "series": "JUN16",
+  "qp": "LEG-6BS03-QP-JUN16.pdf",
+  "ms": "LEG-6BS03-MS-JUN16.pdf",
+  "ins": null,
+  "total": 80,
+  "items": [
+   {
+    "id": "L-6BS03-JUN16-01",
+    "q": 1,
+    "marks": 6,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Explain two possible reasons why China and other emerging economies may have led to increased sales for businesses such as The Pentland Group ."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-6BS03-JUN16-01.png",
+    "size": [
+     794,
+     95
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6BS03-JUN16-01-ms.png",
+    "ms_size": [
+     689,
+     363
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN16-02",
+    "q": 2,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Analyse two reasons why a business such as The Pentland Group may have chosen to expand through takeovers."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-6BS03-JUN16-02.png",
+    "size": [
+     794,
+     95
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6BS03-JUN16-02-ms.png",
+    "ms_size": [
+     689,
+     474
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN16-03",
+    "q": 3,
+    "marks": 9,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 9,
+      "text": "Assess the likely benefits of global sourcing for a business such as The Pentland Group."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "L-6BS03-JUN16-03.png",
+    "size": [
+     794,
+     74
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6BS03-JUN16-03-ms.png",
+    "ms_size": [
+     689,
+     361
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN16-04",
+    "q": 4,
+    "marks": 12,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Evaluate the likely difficulties Berghaus might face when entering a developed market such as the US. TOTAL FOR SECTION A = 35 MARKS SECTION B Answer ALL questions in this section. Evidence B We’re the family business that loves trees At Bettys & Taylors of Harrogate tea and coffee company we’ve been planting and protecting trees since 1990. With the help of our customers we’ve planted 3 million trees worldwide and helped to protect 237,000 hectares of Amazonian rainforest in Peru. In 2009 we launched an ambitious project to help save an area of rainforest the size of Yorkshire – that’s 1.5 million hectares of forest. Our other projects have helped to prevent soil erosion and flooding. Such projects have improved livelihoods and increased incomes and they have even helped communities to regain knowledge about the ecological and traditional values of their native species. (Source: adapted from http://treesforlife.co.uk/) Evidence C Multinationals head back to UK as lower corporation tax takes effect The number of multinational companies wanting to move to Britain jumped by 50% in 2013. More than 60 firms were looking at relocating their global or regional headquarters to Britain in the next 18 months. A report by the accountancy firm Ernst & Young suggested that the influx of multinationals to Britain is due to government policies, including lower corporation tax. Chancellor George Osborne, who has cut corporation tax from 28% to 23% and plans to reduce it to 20% in 2015, said: “This is very welcome news and it shows our economic plan is working. Global companies used to move away from the UK. Thanks to our reforms to the tax system and our clear signals to the world that Britain is open for business, they are coming back.” (Source: adapted from http://www.thisismoney.co.uk/money/news/article-2513658/Back-business- Multinationals-head-UK-lower-corporation-tax-takes-effect.html) Evidence D How global forest-destroyers are turning over a new leaf Indonesia is one of the world’s biggest destroyers of forests and four multinational corporations – APP (Asia Pulp & Paper) , APRIL (Asia Pacific Resources International Limited) , Wilmar and Golden Agri Resources – have been responsible for much of it. APP and APRIL are giant paper-pulp corporations. Collectively, they’ve cleared several million hectares of native Indonesian rainforest and other land to grow fast-growing pulpwoods, destroying the original rainforest in the process. Wilmar and Golden Agri Resources are the world’s two biggest producers of palm oil – a key driver of forest destruction across the tropics, especially in southeast Asia. Until recently these multinationals were considered environmental offenders, but suddenly things seem to be changing, with all four proclaiming ‘no deforestation’ policies. Under growing pressure from the markets and pressure groups to change, Golden Agri Resources led the way, announcing a ‘no-deforestation’ policy in 2011; its sister company APP followed suit in early 2013. Palm oil giant Wilmar was next and finally in early 2014 APRIL too announced a ‘no-deforestation’ pledge. (Source: adapted from http://theconversation.com/how-global-forest- destroyers-are-turning-over-a-new-leaf-22943)"
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8
+    ],
+    "img": "L-6BS03-JUN16-04.png",
+    "size": [
+     794,
+     1473
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6BS03-JUN16-04-ms.png",
+    "ms_size": [
+     689,
+     1466
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN16-05",
+    "q": 5,
+    "marks": 6,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Apart from environmental damage, explain two possible negative impacts a multinational corporation might have on the host country."
+     }
+    ],
+    "shared": false,
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "L-6BS03-JUN16-05.png",
+    "size": [
+     794,
+     95
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6BS03-JUN16-05-ms.png",
+    "ms_size": [
+     689,
+     431
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN16-06",
+    "q": 6,
+    "marks": 6,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Explain two reasons why the UK Government might have decided to reduce the rate of corporation tax."
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "L-6BS03-JUN16-06.png",
+    "size": [
+     794,
+     95
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6BS03-JUN16-06-ms.png",
+    "ms_size": [
+     689,
+     376
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN16-07",
+    "q": 7,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Assess the extent of the trade-off between ethical behaviour and profitability for a company such as Bettys & Taylors of Harrogate ."
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "L-6BS03-JUN16-07.png",
+    "size": [
+     794,
+     95
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6BS03-JUN16-07-ms.png",
+    "ms_size": [
+     689,
+     754
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN16-08",
+    "q": 8,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Assess how important government policies, other than taxation, are to a business when deciding where to locate its operations."
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13
+    ],
+    "img": "L-6BS03-JUN16-08.png",
+    "size": [
+     794,
+     116
+    ],
+    "ms_page": 11,
+    "ms_img": "L-6BS03-JUN16-08-ms.png",
+    "ms_size": [
+     689,
+     848
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN16-09",
+    "q": 9,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Evaluate the extent to which the actions of multinational corporations can be controlled. TOTAL FOR SECTION B = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14,
+     15
+    ],
+    "img": "L-6BS03-JUN16-09.png",
+    "size": [
+     794,
+     140
+    ],
+    "ms_page": 12,
+    "ms_img": "L-6BS03-JUN16-09-ms.png",
+    "ms_size": [
+     689,
+     837
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6BS03",
+  "series": "JUN17",
+  "qp": "LEG-6BS03-QP-JUN17.pdf",
+  "ms": "LEG-6BS03-MS-JUN17.pdf",
+  "ins": null,
+  "total": 80,
+  "items": [
+   {
+    "id": "L-6BS03-JUN17-01",
+    "q": 1,
+    "marks": 6,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Explain two possible reasons why a country, such as Vietnam, might impose tariffs."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-6BS03-JUN17-01.png",
+    "size": [
+     794,
+     93
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6BS03-JUN17-01-ms.png",
+    "ms_size": [
+     689,
+     347
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN17-02",
+    "q": 2,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Analyse one advantage and one disadvantage of a joint venture for businesses, such as Singapore Airlines and AirAsia."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-6BS03-JUN17-02.png",
+    "size": [
+     794,
+     99
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6BS03-JUN17-02-ms.png",
+    "ms_size": [
+     689,
+     473
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN17-03",
+    "q": 3,
+    "marks": 9,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 9,
+      "text": "Assess the benefits to a country, such as Vietnam, of having free trade agreements."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "L-6BS03-JUN17-03.png",
+    "size": [
+     794,
+     114
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6BS03-JUN17-03-ms.png",
+    "ms_size": [
+     689,
+     413
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN17-04",
+    "q": 4,
+    "marks": 12,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Evaluate the likely impact of India’s recent economic growth on multinational firms. TOTAL FOR SECTION A = 35 MARKS SECTION B Answer ALL questions in this section. Evidence C Vietnam encourages farmers to go organic Experts in Vietnam are debating the best direction for the country’s agriculture industry. While agricultural resources are abundant, farmers remain poor. Therefore, some experts suggest turning to organic agriculture to earn money on the global market. Nguyen Lam Vien is the deputy chair of the Vietnam association of enterprises that make high-quality products from Vietnamese produce, created by small-scale agriculture. He said “Organic farm produce is what Vietnam should strive for, it can be sold at prices 50% higher than normal products”. He added “We cannot compete with produce from other export countries which have large-scale production. Therefore, it would be better for Vietnam to conquer global niche markets”. (Source: adapted from http://www.freshplaza.com/article/153424/ Vietnam-encourages-farmers-to-go-organic) Evidence D Dong Nai is Vietnam’s top destination for foreign direct investment (FDI) The southern province of Dong Nai in Vietnam has topped the country in attracting FDI in the first two months of 2016. The province, which borders Ho Chi Minh City to the north and is home to several industrial parks, attracted US$463m worth of FDI, accounting for 46% of its 2016 target and a rise of 3.4% compared to the same period last year. Many of the world’s largest companies from South Korea, Japan and China have invested in the province, including Fujitsu, Formosa, VPIC, Hyonsung, Changshin, and Taekwang. Thailand’s Amata also owns a large-sized industrial estate in Dong Nai. One of the main reasons for the increasing FDI inflow is investors are preparing for expected opportunities from free trade agreements, particularly the Trans-Pacific- Partnership (TPP) Agreement. FDI registered in Vietnam in total saw a year-on-year increase of 12.5% in 2015 to reach $22.76 bn. (Source: adapted from: http://www.nationmultimedia.com/business/ Dong-Nai-is-VNs-top-destination-for-FDI-30279997.html) Evidence E Vietnam’s textile and clothing industry The Vietnamese textile industry, with more than 3,800 companies, is the country’s leading export sector. The country ranks fifth worldwide in textile and clothing exports and has a labour force in that sector of more than 2 million people, of whom 1.3 million are working directly in the industry. Vietnam’s textile and clothing industry has benefitted from increased foreign investment over the past several years and the textile and clothing trade grew consistently through the economic downturn of 2008–2009. The industry’s greatest advantage is its low-cost labour and relatively young and stable workforce. Major US retailers such as Sara Lee, JC Penney, Express, the Gap, Macy’s, Nordstrom’s, Mast Industries and American Eagle, source a sizeable proportion of their imports from Vietnam. (Source: adapted from http://trade.gov/topmarkets/pdf/Textiles_Vietnam.pdf)"
+     }
+    ],
+    "shared": false,
+    "page": 7,
+    "pages": [
+     7,
+     8,
+     10,
+     11
+    ],
+    "img": "L-6BS03-JUN17-04.png",
+    "size": [
+     794,
+     1469
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6BS03-JUN17-04-ms.png",
+    "ms_size": [
+     689,
+     1250
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN17-05",
+    "q": 5,
+    "marks": 6,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Explain two benefits to organic farmers of operating in a global niche market."
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "L-6BS03-JUN17-05.png",
+    "size": [
+     794,
+     78
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6BS03-JUN17-05-ms.png",
+    "ms_size": [
+     689,
+     388
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN17-06",
+    "q": 6,
+    "marks": 6,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Explain two possible reasons why a business, such as Fujitsu, may want to invest in Vietnam."
+     }
+    ],
+    "shared": false,
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "L-6BS03-JUN17-06.png",
+    "size": [
+     794,
+     110
+    ],
+    "ms_page": 9,
+    "ms_img": "L-6BS03-JUN17-06-ms.png",
+    "ms_size": [
+     689,
+     359
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN17-07",
+    "q": 7,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Assess the likely benefits to Vietnam of increasing specialisation in the textile industry."
+     }
+    ],
+    "shared": false,
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "L-6BS03-JUN17-07.png",
+    "size": [
+     794,
+     78
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6BS03-JUN17-07-ms.png",
+    "ms_size": [
+     689,
+     728
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN17-08",
+    "q": 8,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Assess the importance of low labour costs to a business’s decision of where to locate its operations."
+     }
+    ],
+    "shared": false,
+    "page": 15,
+    "pages": [
+     15,
+     16
+    ],
+    "img": "L-6BS03-JUN17-08.png",
+    "size": [
+     794,
+     135
+    ],
+    "ms_page": 11,
+    "ms_img": "L-6BS03-JUN17-08-ms.png",
+    "ms_size": [
+     689,
+     885
+    ]
+   },
+   {
+    "id": "L-6BS03-JUN17-09",
+    "q": 9,
+    "marks": 15,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "Evaluate the likely impact of increasing levels of foreign direct investments (FDI) on a developing economy, such as Vietnam. TOTAL FOR SECTION B = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 17,
+    "pages": [
+     17,
+     18
+    ],
+    "img": "L-6BS03-JUN17-09.png",
+    "size": [
+     794,
+     168
+    ]
+   }
+  ]
+ }
+]
