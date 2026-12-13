@@ -9,9 +9,8 @@ from .pdf import split_ms, mark_label, graded
 
 DL = {1: "Foundation", 2: "Core", 3: "Standard", 4: "Hard", 5: "Stretch"}
 DG = {1: "grade E–D", 2: "grade C", 3: "grade B", 4: "grade A", 5: "grade A*"}
-LOGO = ('<svg viewBox="0 0 32 32" fill="none" stroke="#7fd1ff" stroke-width="1.8"><ellipse cx="16" cy="16" rx="13" ry="5"/>'
-        '<ellipse cx="16" cy="16" rx="13" ry="5" transform="rotate(60 16 16)"/><ellipse cx="16" cy="16" rx="13" ry="5" transform="rotate(120 16 16)"/>'
-        '<circle cx="16" cy="16" r="2.4" fill="#fff" stroke="none"/></svg>')
+FAVICON = '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%23a0522d%22/%3E%3Cg transform=%22translate(4 4)%22 fill=%22none%22 stroke=%22%23fff%22 stroke-width=%222.1%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Crect x=%222.8%22 y=%227%22 width=%2218.4%22 height=%2213.5%22 rx=%222%22/%3E%3Cpath d=%22M8.8 7V5a1.5 1.5 0 0 1 1.5-1.5h3.4A1.5 1.5 0 0 1 15.2 5v2%22/%3E%3Cpath d=%22M2.8 12.8h18.4M12 11.8v2%22/%3E%3C/g%3E%3C/svg%3E">'
+LOGO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="7" width="18.4" height="13.5" rx="2"/><path d="M8.8 7V5a1.5 1.5 0 0 1 1.5-1.5h3.4A1.5 1.5 0 0 1 15.2 5v2"/><path d="M2.8 12.8h18.4M12 11.8v2"/></svg>'  # subject icon, shared with the Stanley Studying Section hub
 SERIES_ORDER = ["JUN25", "JUN24", "JUN23", "JUN22", "OCT21", "OCT20", "JUN19", "JUN18", "JUN17"]
 PAPER_NAME = {"01": "9BS0/01 Marketing, people and global businesses", "02": "9BS0/02 Business activities, decisions and strategy", "03": "9BS0/03 Investigating business in a competitive environment"}
 PRERELEASE = {"JUN25": "9bs0-03-pre-release-2025.pdf", "JUN24": "9bs0-03-pre-release-2406.pdf", "JUN23": "9bs0-03-pre-release-2306.pdf", "JUN22": "9bs0-03-pre-release-june-2022.pdf",
@@ -52,7 +51,7 @@ def page(title, body, depth=0, active="", hero="", extra_head=""):
            ("builder.html", "Build a paper", "builder"), ("technique.html", "Exam technique", "technique"),
            ("practice.html", "Quick-fire", "practice"), ("search.html", "Search", "search"), ("spec.html", "Specification", "spec")]
     links = "".join(f'<a href="{r}{u}" class="{"on" if k == active else ""}">{t}</a>' for u, t, k in nav)
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">{FAVICON}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} · Edexcel A level Business</title><link rel="stylesheet" href="{r}style.css">{KATEX}{extra_head}<script src="{r}app.js"></script><script src="/StanleyStudyingSection/account.js" defer></script></head>
 <body><header class="top"><div class="wrap"><a class="brand" href="{r}index.html">{LOGO}<span>Edexcel Business · 9BS0</span></a>
 <nav class="main">{links}<button class="tbtn" id="themebtn" title="Light / dark">◐</button></nav></div></header>
