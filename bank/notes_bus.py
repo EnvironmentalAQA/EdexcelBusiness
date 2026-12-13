@@ -108,7 +108,7 @@ NOTES = [
       ["Forgetting to subtract the cost in NPV or decision-tree calculations."], [dg.decision_tree()]),
     N("influences-decisions", ["Corporate influences: short-termism vs long-termism; evidence-based vs subjective decision making.",
                                "Corporate culture: strong and weak cultures; Handy's power, role, task and person cultures; changing culture is slow.",
-                               "Shareholders vs stakeholders; stakeholder mapping (power and interest); CSR.",
+                               "Shareholders vs stakeholders; stakeholder objectives and influences; CSR. (Power–interest mapping is a useful tool but is not named in the specification.)",
                                "Business ethics: trade-offs between ethics and profit; pay and rewards."],
       [("Corporate culture", "The values, attitudes and beliefs shared in a business"), ("Stakeholder", "Anyone affected by or affecting the business")],
       ["Assuming ethics always costs profit – it can build reputation."], [dg.stakeholder_map()]),
