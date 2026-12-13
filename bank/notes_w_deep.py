@@ -64,7 +64,7 @@ NOTES = [
         "**Maslow:** hierarchy of needs (physiological, safety, social, esteem, self-actualisation).",
         "**Herzberg:** hygiene factors (pay, conditions) prevent dissatisfaction; motivators (recognition, responsibility, achievement) give satisfaction. Job enrichment and empowerment.",
         "**Financial incentives:** piecework, commission, bonuses, profit share, performance-related pay. **Non-financial:** delegation, consultation, empowerment, team working, flexible working, job rotation, job enrichment.",
-        "**Leadership styles:** autocratic, paternalistic, democratic, laissez-faire; Tannenbaum–Schmidt continuum from boss-centred to subordinate-centred.",
+        "**Leadership styles:** autocratic, paternalistic, democratic, laissez-faire.",
         "**Evaluation:** the best style depends on the situation, staff skills and urgency."],
       keys=[("Hygiene factor", "Herzberg: a factor that causes dissatisfaction if missing"), ("Empowerment", "Giving staff authority to make decisions")]),
     D("entrepreneurs", [
@@ -139,7 +139,7 @@ NOTES = [
       keys=[("Expected value", "Weighted average of possible outcomes"), ("Float", "Time a task can be delayed without delaying the project")]),
     D("influences-decisions", [
         "**Corporate culture:** strong vs weak; Handy’s power, role, task and person cultures.",
-        "**Shareholder vs stakeholder models:** maximising returns vs balancing all stakeholders; stakeholder mapping by power and interest.",
+        "**Shareholder vs stakeholder models:** maximising returns vs balancing all stakeholders; stakeholder objectives and influences (power–interest mapping is useful but not named in the specification).",
         "**Business ethics:** ethical trade-offs between profit and doing right; pay, supply chains, environment; CSR.",
         "**Pressure groups** influence through publicity, lobbying, boycotts."],
       keys=[("Stakeholder mapping", "Plotting stakeholders by power and interest"), ("CSR", "Corporate social responsibility")]),
@@ -153,10 +153,10 @@ NOTES = [
       keys=[("ROCE", "Return on capital employed"), ("Gearing", "Proportion of capital from long-term borrowing")]),
     D("managing-change", [
         "**Causes of change:** internal (new leadership, growth) and external (technology, competition, economy).",
-        "**Lewin’s force field analysis:** driving forces vs restraining forces.",
+        "**Key factors in change:** organisational culture, size of the organisation and the time/speed of change.",
         "**Resistance to change:** fear, self-interest, low tolerance; managed by communication, participation, training.",
         "**Scenario planning and contingency planning** prepare for unexpected events."],
-      keys=[("Force field analysis", "Lewin’s model of forces for and against change")]),
+      keys=[("Resistance to change", "Opposition to change from staff or other stakeholders, which managers must manage")]),
     # ================================================================ Theme 4
     D("globalisation", [
         "**Growing economies:** BRICS and MINT; GDP per capita, literacy, health, HDI as indicators.",

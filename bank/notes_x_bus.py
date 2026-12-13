@@ -180,7 +180,7 @@ NOTES = [
       ["Wrong formula.", "No interpretation."],
       [("Operating profit £60k, capital employed £400k. ROCE?", ["60 ÷ 400 × 100.", "= 15%."])]),
     N("managing-change",
-      ["Causes of change; resistance and overcoming it (Kotter, Lewin’s force field).",
+      ["Causes of change; key factors (culture, size, speed of change); managing resistance to change.",
        "Scenario planning.",
        "Apply to the context."],
       ["Change management costs money.",
