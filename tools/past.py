@@ -187,6 +187,11 @@ def blank_answer_lines(img, page, clip, zoom):
     return img, left
 
 
+def page_shift(page):
+    """June 2019 papers are printed on a wider sheet with crop marks: the content column sits further right."""
+    return max(0, (page.rect.width - 596) / 2)
+
+
 def render(doc, regs, path, x0=X0, x1=X1, zoom=1.5, extra=None, extra_label="", nolines=False):
     """extra: booklet regions shown below the question under a banner (extra_label)."""
     if extra:
@@ -210,7 +215,8 @@ def render(doc, regs, path, x0=X0, x1=X1, zoom=1.5, extra=None, extra_label="", 
     ims = []
     for pn, ys, ye in regs:
         page = doc[pn]
-        clip = pymupdf.Rect(x0, ys, x1, min(ye, page.rect.height))
+        off = page_shift(page) if x1 == X1 else 0
+        clip = pymupdf.Rect(x0 + off, ys, x1 + off, min(ye, page.rect.height))
         pix = page.get_pixmap(clip=clip, matrix=pymupdf.Matrix(zoom, zoom), colorspace=pymupdf.csGRAY)
         im = Image.open(io.BytesIO(pix.tobytes("png")))
         if nolines:
@@ -258,7 +264,7 @@ def print_regions_qp(doc, regs, ps):
                 if m:
                     w = pymupdf.get_text_length(m.group(0), fontsize=sp["y1"] - sp["y"]) if hasattr(pymupdf, "get_text_length") else 10
                     labels.append((sp["x"], sp["y"], max(8, min(w * 0.9, 16)), sp["y1"] - sp["y"], "ocr", None))
-        out.append(printimg.region(page, PX0, PX1, ys, ye, labels, []))
+        out.append(printimg.region(page, PX0 + page_shift(page), PX1 + page_shift(page), ys, ye, labels, []))
     return out
 
 
@@ -458,6 +464,10 @@ def kind_of(paper, sec, q):
     return "dr"          # every 9BS0 question is a case: parts (a)-(e) on Papers 1/2, (a)-(d) on Paper 3
 
 
+# questions whose number stands on a lead-in line or diagram above part (a): (page index, top, y of the question number)
+LEAD_IN = {("01-JUN19", 1): (4, 85, 89), ("01-JUN24", 2): (12, 104, 145), ("02-JUN17", 2): (14, 84, 88)}
+
+
 def booklet_sections(doc, after):
     """Papers from June 2023 print the extracts in a Source Booklet appended to the question paper.  Returns
     {section letter: (start, stop)} positions in that booklet ({} for papers with the extracts inside the paper)."""
@@ -530,6 +540,9 @@ def main():
                 regs = regs[:4]
             return msl[a][0] + 1, regs
 
+        for (ser, qn), (pn, y, _) in LEAD_IN.items():
+            if ser == f"{paper}-{series}":
+                lead[next(i for i, l in enumerate(labels) if l[2] == qn and l[3])] = (pn, y + 6)
         bsec = booklet_sections(doc, (end[0] if end else 1))
         qnums = []
         for l in labels:
@@ -601,8 +614,9 @@ def main():
                         item["ms_img"] = f"{item['id']}-ms.png"
                         item["ms_size"] = render(msdoc, mregs, os.path.join(IMG, item["ms_img"]), x0=25, x1=msdoc[0].rect.width - 20, zoom=1.3)
                 if pdfdata and regs:
-                    pq = [printimg.region(doc[pn], PX0, PX1, ys, ye, [], []) for pn, ys, ye in cregs]
-                    pq += print_regions_qp(doc, regs, [{"page": st[0], "y": st[1]}])
+                    pq = [printimg.region(doc[pn], PX0 + page_shift(doc[pn]), PX1 + page_shift(doc[pn]), ys, ye, [], []) for pn, ys, ye in cregs]
+                    qy = LEAD_IN[f"{paper}-{series}", qn][2] if L_ == "a" and (f"{paper}-{series}", qn) in LEAD_IN else st[1]
+                    pq += print_regions_qp(doc, regs, [{"page": st[0], "y": qy}])
                     pms = print_regions_ms(msdoc, mregs, qn) if mregs else []
                     with open(os.path.join(PDFDATA, item["id"] + ".json"), "w") as f:
                         json.dump({"q": pq, "ms": pms}, f, separators=(",", ":"))
