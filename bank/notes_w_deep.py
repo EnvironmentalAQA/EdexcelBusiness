@@ -172,7 +172,7 @@ NOTES = [
         "**Why governments protect:** to protect infant industries, jobs and strategic industries, to counter dumping, and to raise revenue.",
         "**Effects on business:** tariffs raise the cost of imported components, quotas restrict supply, and retaliation can hit exporters (e.g. US–China tariffs, post-Brexit EU customs checks raising costs for UK SMEs).",
         "**Benefits of a bloc to members’ firms:** larger tariff-free market, economies of scale, easier movement of labour and capital, common standards. **Drawbacks:** trade diversion, regulation, competition from other members.",
-        "**Firms outside a bloc** may set up factories inside it to avoid the external tariff (Nissan in Sunderland to serve the EU)."],
+        "**Firms outside a bloc** may set up factories inside it to avoid the external tariff (Nissan chose Sunderland in the 1980s, when the UK was inside the bloc)."],
       keys=[("Tariff", "A tax on imports")]),
     D("global-expansion", [
         "**Reasons to trade internationally:** market saturation at home, extending PLC, spreading risk, cost reduction.",
