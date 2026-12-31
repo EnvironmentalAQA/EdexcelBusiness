@@ -99,7 +99,7 @@ DEEP = [
                   "<b>Evaluation within the paragraph:</b> weighing, not just listing."),
                  ("Overall, financial incentives are effective for short-term, measurable targets, but are not the most effective on their own. The best approach depends on pay levels, the retailer's positioning and its labour turnover; a combination of a fair basic wage, team-based bonuses and non-financial motivators is likely to work best for a large retailer.",
                   "<b>Judgement:</b> answers the question, uses “it depends on” with specific factors, and proposes a supported conclusion."),
-             ], "Level 4 (17–20): accurate knowledge, well-developed chains of reasoning, balanced evaluation and a fully supported judgement that recognises the significance of the context."),
+             ], "Level 4 (15–20): accurate knowledge, well-developed chains of reasoning, balanced evaluation and a fully supported judgement that recognises the significance of the context."),
              ("pitfalls", ["Describing Maslow or Herzberg with no link to the business in the question.", "One-sided answers.", "A conclusion that repeats points instead of judging."]),
          ]),
     dict(topic="the-market", title="Price elasticity of demand: calculate and use it",
