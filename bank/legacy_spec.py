@@ -11,6 +11,8 @@ BOARD = "Edexcel"
 SPEC = "9BS0"
 OLD_SPEC = "Edexcel GCE Business Studies (to 2017)"
 LAYOUT = "edexcel"
+HEADINGS = r"^(SECTION B\b|Evidence A$)"         # the evidence / case study printed before a section's questions
+SHARED = HEADINGS           # is shown with each question of that section
 _B = "https://qualifications.pearson.com/content/dam/pdf/A-Level/Business-Studies/2013/Exam-materials/"
 SOURCES = [
     ("url", _B + "6BS01_01_que_20160519.pdf", "6BS01", "QP", "JUN16"), ("url", _B + "6BS01_01_rms_20160817.pdf", "6BS01", "MS", "JUN16"),
